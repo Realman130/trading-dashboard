@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  /* FTMO MetriX–inspired: clean dark analytics */
+  --bg: #0b0f14;
+  --bg-elevated: #121820;
+  --panel: #151c26;
+  --panel-2: #1a2330;
+  --panel-3: #202b3a;
+  --border: #2a3545;
+  --border-dim: #1e2836;
+  --text: #e8eef6;
+  --muted: #8b97a8;
+  --green: #21c17a;
+  --green-bg: rgba(33, 193, 122, 0.12);
+  --red: #ef5b5b;
+  --red-bg: rgba(239, 91, 91, 0.12);
+  --blue: #3b82f6;
+  --blue-bg: rgba(59, 130, 246, 0.12);
+  --amber: #f5a524;
+  --amber-bg: rgba(245, 165, 36, 0.12);
+  --teal: #3b82f6;
+  --teal-bg: rgba(59, 130, 246, 0.12);
+  --neutral-bg: #121820;
+  --background: var(--bg);
+  --foreground: var(--text);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-mono);
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body), "Segoe UI", sans-serif;
+  font-feature-settings: "ss01" on, "cv01" on;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 999px;
+}
